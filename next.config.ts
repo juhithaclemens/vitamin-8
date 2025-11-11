@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  turbopack: {
+    root: "./", // 👈 tells Next.js this is the correct project root
+  },
 };
 
 export default nextConfig;
